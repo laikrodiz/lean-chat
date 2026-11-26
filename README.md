@@ -29,7 +29,7 @@ Every revision cancels all prior votes. The council ends in one of two states:
 - **Unanimous:** Every seat approves the exact same version.
 - **Unresolved:** The four-minute deadline expires without agreement, or the lead stops the room because a participant declines, fails, or cannot join.
 
-The lead publishes the question and decision in the original T3 chat. Expand the conversation to read the remarks, proposals, objections, and votes. If HTML is unavailable, the lead publishes the full text transcript instead.
+In the original T3 chat, the view shows the question above a collapsed conversation. The lead states the result in the reply, or explains why the council did not agree. Expand the conversation to read the exact proposals, objections, and votes. If HTML is unavailable, the lead publishes the full text transcript instead.
 
 ## Privacy and authority
 

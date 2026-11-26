@@ -51,16 +51,11 @@ def state(header, rows):
 
 def render(header, rows):
     e = html.escape
-    _, _, status = state(header, rows)
-    props = [r for r in rows if r["kind"] == "propose"]
-    decision = (props[-1]["body"] if status == "UNANIMOUS" else
-                "No unanimous decision." if status == "UNRESOLVED" else "Discussion in progress.")
     parts = ['<section class="lean-chat"><style>.lean-chat{max-width:64ch;line-height:1.5}'
-             '.lean-chat h3{font-size:.92em;margin:0 0 .4em}.lean-chat p{margin:0 0 1em}'
+             '.lean-chat p{margin:0 0 .75em}'
              '.lean-chat details{border-top:1px solid var(--border)}'
-             '.lean-chat summary{cursor:pointer;padding:.65em 0}</style><h3>Question</h3><p>',
-             e(header["question"]), '</p><h3>Council decision</h3><p style="white-space:pre-line">',
-             e(decision), "</p>"]
+             '.lean-chat summary{cursor:pointer;padding:.65em 0;color:var(--muted-foreground)}</style><p>',
+             e(header["question"]), "</p>"]
     parts.append(f"<details><summary>Conversation · {len(rows)} messages</summary>")
     for i,r in enumerate(rows,1):
         kind, name, v = r["kind"], e(r["name"]), r["version"]
