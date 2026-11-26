@@ -1,0 +1,5 @@
+interface:
+  display_name: "Lean Chat"
+  short_description: "Discuss one question with a model council"
+policy:
+  allow_implicit_invocation: true
